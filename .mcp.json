@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sqlite-lab": {
+      "type": "stdio",
+      "command": "python.exe",
+      "args": ["implementation/mcp_server.py"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
